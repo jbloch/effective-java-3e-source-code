@@ -63,3 +63,13 @@ fabric.properties
 
 # Editor-based Rest Client
 # .idea/httpRequests
+
+# Gradle
+.gradle
+build
+
+# Eclipse
+.settings
+.classpath
+.project
+bin
